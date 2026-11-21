@@ -142,14 +142,14 @@ SnapClass NEEDS **a PERSISTENT Node.js PROCESS and a PERSISTENT DISK** (for the 
 
 > **Never use an ephemeral filesystem for `DATA_DIR`.** Free tiers without a persistent disk erase the database on every restart or deploy.
 
-### Render
+### RENDER 
 
-1. Push the project to GitHub.
+1. PUSH the project to GitHub.
 2. In Render, create a **Blueprint** from the repository. `render.yaml` defines a web service, a 1 GB persistent disk mounted at `/var/data`, and a generated `SESSION_SECRET`.
 3. Set `SITE_URL` to your service URL.
-4. Deploy. The health check is `/api/health`.
+4. DEPLOY. The health check is `/api/health`.
 
-Persistent disks require a paid Render instance type; check Render's current pricing.
+PERSISTENT DISK REQUIRE A PAID RENDER INSTANCE type; check Render's current pricing.
 
 ### Docker (any host)
 
