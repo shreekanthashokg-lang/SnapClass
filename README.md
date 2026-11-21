@@ -22,13 +22,13 @@ SnapClass is a working full-stack web application. Teachers create subjects and 
 - [Future scope](#future-scope)
 - [Author](#author)
 
-## What works
+## WHAT WORKS 
 
-**Accounts**
+**ACCOUNTS**
 - Teacher and student registration and sign-in (username and password, hashed with bcrypt, sessions in signed `HttpOnly` cookies).
 - Role-based access: a teacher can only see their own subjects; a student can only see their own enrollments.
 
-**Teachers**
+**TEACHERS**
 - Create subjects (code, name, section). Each gets a join link and a real, scannable QR code.
 - See the roster, including which students have enrolled a face and a voice.
 - **Photo attendance:** add one or more class photos; every face is detected in the browser and matched against enrolled students.
@@ -36,8 +36,8 @@ SnapClass is a working full-stack web application. Teachers create subjects and 
 - Review every result, toggle any row to present or absent, then confirm and save (or discard).
 - Attendance records per subject, and a CSV export.
 
-**Students**
-- Register, join a subject with its code, or by opening the link / scanning the QR code.
+**STUDENTS**
+- Register, JOIN A SUBJECT WITH ITS CODE, OR BY OPENING THE link / scanning the QR code.
 - Enroll a face (webcam) and a voice (microphone). Either can be redone at any time.
 - A dashboard showing each subject with classes held and classes attended.
 
