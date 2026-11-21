@@ -131,9 +131,9 @@ OPEN http://localhost:8787. In production the SERVER SERVES THE BUILT SITE AND T
 
 `.env` is read automatically by `npm start` and `npm run dev:server`. **Never commit a real `.env`.** Variables starting with `VITE_` are embedded in the public site; never put secrets in them.
 
-## Deployment
+## DEPLOYMENT 
 
-SnapClass needs **a persistent Node.js process and a persistent disk** (for the SQLite file). That rules out hosts that only serve static files or run short-lived serverless functions.
+SnapClass NEEDS **a PERSISTENT Node.js PROCESS and a PERSISTENT DISK** (for the SQLite file). That rules out hosts that only serve static files or run short-lived serverless functions.
 
 **Works:** Render (web service + disk), Railway or Fly.io (with a volume), any VPS, or any Docker host.
 **Does not work as-is:** Vercel, Netlify, Cloudflare Pages and GitHub Pages. They cannot run this server or keep the database.
