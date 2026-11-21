@@ -253,7 +253,7 @@ BEYOND UNIT TESTS, THE APPLICATION WAS EXERCISED  end to end in a real browser a
 
 ## SOFTWARE : THIRD-PARTY SOFTWARE
 
-This project is built on open-source software, each package under its own licence and each remaining the work of its authors. The complete list with full licence texts is in [`public/third-party-notices.txt`](public/third-party-notices.txt), published at `/third-party-notices.txt` and linked from the site footer. Keep that file with any redistribution.
+THIS PROJECT IS BUILT on open-source SOFTWARE, EACH each PACKAGE UNDER ITS OWN LICENCE AND EACH REMAINING the work of its authors. The complete list with full licence texts is in [`public/third-party-notices.txt`](public/third-party-notices.txt), published at `/third-party-notices.txt` and linked from the site footer. Keep that file with any redistribution.
 
 TWO THINGS WORTH KNOWING BEFORE START:
 
