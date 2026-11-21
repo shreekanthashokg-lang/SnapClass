@@ -71,9 +71,9 @@ EVERY RESULT IS SHOWN TO THE teacher before saving, WITH ITS SCORE AND CAN BE OV
 | Frontend | React 19, TypeScript (strict), React Router 7, Tailwind CSS 4, Motion, Vite 8 |
 | Quality | ESLint (with jsx-a11y), Vitest |
 
-## A note on `node:sqlite`
+## A NOTE ON `node:sqlite`
 
-The database layer uses Node's own built-in SQLite module rather than a third-party native
+THE DATABASES LAYER USES NODE'S OWN built-in SQLite module rather than a third-party native
 binding. It is marked **experimental** by Node (you will see a one-line warning in the server
 log; it is informational, not an error) but has been stable since Node 22.5 and needs no
 compiler, build tools, or prebuilt-binary download - `npm install` never needs to build
@@ -92,7 +92,7 @@ cp .env.example .env
 RUN THE API AND THE FRONTEND IN TWO TERMINALS USING SPLITS : 
 
 
-Open http://localhost:5173.
+OPEN http://localhost:5173.
 
 > CAMERA AND MICROPHONE ACCESS REQUIRE A  **secure context**: `https://` or `http://localhost`. ON THE OTHER ADDRESSES THE BROWSER  WILL BLOCK THEM 
 
@@ -103,7 +103,7 @@ npm run build
 SESSION_SECRET=$(node -e "console.log(require('crypto').randomBytes(48).toString('hex'))") npm start
 ```
 
-Open http://localhost:8787. In production the server serves the built site and the API from one process.
+OPEN http://localhost:8787. In production the SERVER SERVES THE BUILT SITE AND THE API FROM ONE PROCESS.
 
 ### COMPLETE SCRIPTS
 
