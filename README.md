@@ -14,7 +14,7 @@ Unlike fully automated systems that immediately store biometric results, SnapCla
 
 The application combines modern web technologies, browser-based face recognition, lightweight voice matching, secure authentication, and persistent attendance storage into a single platform that can be self-hosted or deployed to cloud infrastructure.
 
-Key Features
+QUALITY KEY FEATURES
 Teacher Features
 Subject Management
 Teachers can create and manage multiple subjects, each with:
