@@ -262,7 +262,7 @@ TWO THINGS WORTH KNOWING BEFORE START:
 
 THIS REPOSITORY DOES not yet include a `LICENSE` file for the project's own code. Choose one that suits you and add it before publishing.
 
-## Future scope
+## NEXT FUTURE SCOPE FROM THIS PROJECT
 
 IDEAS THAT ARE IMPLEMENTED :
 
