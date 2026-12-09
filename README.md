@@ -1,5 +1,5 @@
 SnapClass
-Smart Attendance Management Using Face Recognition and Voice Verification
+SMART ATTEDANCE MANAGEMENT Using Face Recognition and Voice Verification
 
 Capture attendance from a classroom photograph or voice sample, review the generated results, make corrections when necessary, and save verified attendance records with complete reporting and CSV export support.
 
