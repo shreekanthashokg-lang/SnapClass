@@ -222,7 +222,7 @@ Architecture Overview
 Design Goals
 SnapClass was built with the following objectives:
 
-Minimize classroom attendance overhead
+MINIMIZE CLASSROOM ATTENDANCE OVERHEAD
 Avoid expensive cloud biometric services
 Preserve student privacy where possible
 Keep deployment simple
