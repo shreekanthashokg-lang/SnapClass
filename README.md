@@ -221,7 +221,7 @@ All endpoints are under `/api` and use cookie sessions. Teacher-only and student
 | `GET /subjects/:id/attendance/records[.csv]` | teacher | Session list / CSV export |
 | `GET /health` | anyone | Health check |
 
-## Testing
+## TESTIGN PROCESS
 
 ```bash
 npm run typecheck && npm run lint && npm test
