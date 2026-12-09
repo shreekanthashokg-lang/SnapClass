@@ -169,7 +169,7 @@ Student Recording
        │
        ▼
  Attendance Saved
-Why SnapClass Uses a Review Step
+WHY SNAPCLASS USES A REVIEW STEP
 Many biometric attendance systems automatically mark students present based solely on algorithmic output.
 
 SnapClass intentionally avoids this approach.
