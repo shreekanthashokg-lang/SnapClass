@@ -52,7 +52,7 @@ Correct misidentified faces
 Reject the entire session
 Only teacher-approved attendance data is stored.
 
-Attendance Through Voice Recognition
+ATTENDANCE THROUGH VOICE RECOGNITION 
 For environments where a photo is unavailable or impractical, teachers may use voice-based attendance.
 
 Each student records a short voice sample during enrollment.
