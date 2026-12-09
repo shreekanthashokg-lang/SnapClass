@@ -69,7 +69,7 @@ A similarity score is generated
 The teacher reviews the result before confirming attendance.
 
 Attendance Reports
-Teachers have access to:
+TEACHER ALSO HAVE THE COMPLETE ACCESS TO :
 
 Historical attendance sessions
 Per-subject attendance records
