@@ -116,8 +116,8 @@ The raw audio recording is discarded after processing.
 
 Students may re-enroll at any time if their appearance changes or a better voice sample is desired.
 
-Attendance Dashboard
-Each student receives a personalized dashboard showing:
+ATTENDANCE FUTURE
+EACH STUDENT receives a personalized dashboard showing:
 
 Enrolled subjects
 Total classes conducted
